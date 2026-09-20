@@ -196,6 +196,7 @@ private static void BuildInternal(BuildTarget buildTarget)
     buildParameters.CompressOption = ECompressOption.LZ4;
     buildParameters.ClearBuildCacheFiles = false; //不清理构建缓存，启用增量构建，可以提高打包速度！
     buildParameters.UseAssetDependencyDB = true; //使用资源依赖关系数据库，可以提高打包速度！
+    buildParameters.EnableAssetPathValidation = true; //检测资源路径中的Unicode格式控制字符
     
     // 执行构建
     LegacyBuildPipeline pipeline = new LegacyBuildPipeline();

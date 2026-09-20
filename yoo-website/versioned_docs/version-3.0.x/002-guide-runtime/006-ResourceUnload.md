@@ -64,9 +64,18 @@ var operation = package.UnloadUnusedAssetsAsync(options);
 如果需要控制强制卸载行为，使用构造函数创建 `UnloadAllAssetsOptions`：
 
 ```csharp
-var options = new UnloadAllAssetsOptions(shouldReleaseHandles: true, shouldLockLoading: true);
+var options = new UnloadAllAssetsOptions(
+    shouldReleaseHandles: true,
+    shouldLockLoading: true,
+    shouldWaitUnloadUnused: true);
 var operation = package.UnloadAllAssetsAsync(options);
 ```
+
+参数说明：
+
+`shouldWaitUnloadUnused` 开启后，异步操作会等待引擎底层资源卸载完毕。这个过程的耗时较长，会显著拉长等待时间，建议只在需要确保底层资源已经释放的场景下开启。
+
+> **注意**：`ResourcePackage.DestroyPackageAsync()` 内部已经使用 `shouldWaitUnloadUnused: true`，因此销毁包裹本身就会等待底层资源卸载完毕。
 
 ### 场景卸载范例
 

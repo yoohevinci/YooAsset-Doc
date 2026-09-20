@@ -83,6 +83,17 @@ internal class GooglePlayFileSystem : BuiltinFileSystem, IFileSystem
 }
 ```
 
+### 扩展程序集
+
+YooAsset的内部类型和接口全部做了internal修饰符，扩展代码必须放在允许访问这些内部类型的程序集下。
+
+从3.0.6版本开始，YooAsset向以下两个程序集名称开放了内部成员访问权限：
+
+1. `YooAsset.Custom`：可以访问运行时程序集的内部成员。
+2. `YooAsset.Custom.Editor`：可以访问运行时程序集和编辑器程序集的内部成员。
+
+因此项目的扩展程序集可以直接把asmdef名称命名为`YooAsset.Custom`（运行时扩展）或`YooAsset.Custom.Editor`（编辑器扩展），不需要沿用示例工程的`YooAsset.Extension`命名。
+
 ### 接口职责
 
 `IFileSystem`的核心职责可以分为以下几类：
