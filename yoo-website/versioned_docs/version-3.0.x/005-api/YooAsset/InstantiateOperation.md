@@ -33,13 +33,13 @@ protected override void InternalUpdate()
 ```
 ### InternalWaitForCompletion()
 内部同步等待方法（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L146)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L142)
 ```csharp title="Declaration"
 protected override void InternalWaitForCompletion()
 ```
 ### InternalGetDescription()
 获取操作的描述信息（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L151)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L147)
 ```csharp title="Declaration"
 protected override string InternalGetDescription()
 ```
@@ -48,7 +48,7 @@ protected override string InternalGetDescription()
 
 `System.String`: 操作的描述字符串，默认返回空字符串。### Cancel()
 取消实例化对象操作
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L160)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/InstantiateOperation.cs#L156)
 ```csharp title="Declaration"
 public void Cancel()
 ```

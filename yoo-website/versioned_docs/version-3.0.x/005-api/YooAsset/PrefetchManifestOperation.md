@@ -26,7 +26,7 @@ protected override void InternalUpdate()
 ```
 ### CreateResourceDownloader(ResourceDownloaderOptions)
 创建资源下载器，用于下载指定的资源标签列表关联的资源包文件。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/PrefetchManifestOperation.cs#L113)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/PrefetchManifestOperation.cs#L114)
 ```csharp title="Declaration"
 public ResourceDownloaderOperation CreateResourceDownloader(ResourceDownloaderOptions options)
 ```
@@ -42,7 +42,7 @@ public ResourceDownloaderOperation CreateResourceDownloader(ResourceDownloaderOp
 
 ### CreateBundleDownloader(BundleDownloaderOptions)
 创建资源下载器，用于下载指定的资源信息列表依赖的资源包文件。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/PrefetchManifestOperation.cs#L129)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/PrefetchManifestOperation.cs#L130)
 ```csharp title="Declaration"
 public ResourceDownloaderOperation CreateBundleDownloader(BundleDownloaderOptions options)
 ```

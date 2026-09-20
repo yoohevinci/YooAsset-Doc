@@ -14,6 +14,8 @@
 缓存清理方式标识符
 ### [ClearCacheOperation](../YooAsset/ClearCacheOperation.md)
 清理缓存操作
+### [CustomAsyncOperation](../YooAsset/CustomAsyncOperation.md)
+自定义异步操作基类
 ### [CustomPlayModeOptions](../YooAsset/CustomPlayModeOptions.md)
 自定义运行模式的操作选项
 ### [DefaultDownloadRetryPolicy](../YooAsset/DefaultDownloadRetryPolicy.md)
@@ -55,7 +57,9 @@
 ### [PackageBuildResult](../YooAsset/PackageBuildResult.md)
 资源包裹构建的返回结果
 ### [PackageDetails](../YooAsset/PackageDetails.md)
-资源包裹的详细信息，用于外部查询包裹配置。
+资源包裹的详细信息
+### [PackageTags](../YooAsset/PackageTags.md)
+标签集合
 ### [PrefetchManifestOperation](../YooAsset/PrefetchManifestOperation.md)
 预取清单操作，用于提前加载指定版本的资源清单。
 ### [RawFileHandle](../YooAsset/RawFileHandle.md)

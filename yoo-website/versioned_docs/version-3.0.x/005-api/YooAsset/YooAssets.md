@@ -148,9 +148,22 @@ public static bool ContainsPackage(string packageName)
 |:--- |:--- |:--- |
 | `System.String` | *packageName* | 包裹名称 |
 
+### StartOperation(CustomAsyncOperation)
+将自定义异步操作提交到全局调度器
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/YooAssets.cs#L214)
+```csharp title="Declaration"
+public static void StartOperation(CustomAsyncOperation operation)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+|:--- |:--- |:--- |
+| [YooAsset.CustomAsyncOperation](../YooAsset/CustomAsyncOperation.md) | *operation* | 自定义异步操作 |
+
 ### SetAsyncOperationMaxTimeSlice(long)
 设置异步系统参数，每帧执行消耗的最大时间切片。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/YooAssets.cs#L214)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/YooAssets.cs#L227)
 ```csharp title="Declaration"
 public static void SetAsyncOperationMaxTimeSlice(long milliseconds)
 ```

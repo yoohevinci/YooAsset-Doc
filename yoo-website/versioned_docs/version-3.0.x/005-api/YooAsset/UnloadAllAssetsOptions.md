@@ -24,3 +24,9 @@ public bool ShouldReleaseHandles { get; }
 ```csharp title="Declaration"
 public bool ShouldLockLoading { get; }
 ```
+### ShouldWaitUnloadUnused
+是否等待引擎底层资源卸载完毕
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourceManager/Operations/UnloadAllAssetsOptions.cs#L25)
+```csharp title="Declaration"
+public bool ShouldWaitUnloadUnused { get; }
+```

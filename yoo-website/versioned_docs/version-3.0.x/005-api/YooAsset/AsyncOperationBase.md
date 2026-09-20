@@ -12,6 +12,12 @@ description: "异步操作基类"
 public abstract class AsyncOperationBase : IEnumerator, IComparable<AsyncOperationBase>
 ```
 ## Properties
+### IsWaitForCompletion
+是否正处于同步等待状态
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L33)
+```csharp title="Declaration"
+protected bool IsWaitForCompletion { get; }
+```
 ### IsBusy
 当前帧时间切片是否已用完
 ###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L41)
@@ -57,31 +63,25 @@ public void WaitForCompletion()
 ```
 ### InternalStart()
 内部启动方法（子类必须实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L285)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L306)
 ```csharp title="Declaration"
 protected abstract void InternalStart()
 ```
 ### InternalUpdate()
 内部更新方法（子类必须实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L290)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L311)
 ```csharp title="Declaration"
 protected abstract void InternalUpdate()
 ```
-### InternalAbort()
-内部中止方法（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L295)
-```csharp title="Declaration"
-protected virtual void InternalAbort()
-```
 ### InternalDispose()
 内部释放方法（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L302)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L316)
 ```csharp title="Declaration"
 protected virtual void InternalDispose()
 ```
 ### InternalGetDescription()
 获取操作的描述信息（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L310)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L324)
 ```csharp title="Declaration"
 protected virtual string InternalGetDescription()
 ```
@@ -90,19 +90,19 @@ protected virtual string InternalGetDescription()
 
 `System.String`: 操作的描述字符串，默认返回空字符串。### InternalWaitForCompletion()
 内部同步等待方法（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L321)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L335)
 ```csharp title="Declaration"
 protected virtual void InternalWaitForCompletion()
 ```
 ### SetResult()
 将操作标记为成功完成
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L330)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L344)
 ```csharp title="Declaration"
 protected void SetResult()
 ```
 ### SetError(string)
 将操作标记为失败
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L342)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L356)
 ```csharp title="Declaration"
 protected void SetError(string error)
 ```
@@ -115,7 +115,7 @@ protected void SetError(string error)
 
 ### CalculateMultiStageProgress(int, int, int, int)
 计算多阶段操作的整体进度
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L359)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L373)
 ```csharp title="Declaration"
 protected float CalculateMultiStageProgress(int stageIndex, int stageCount, int remaining, int total)
 ```
@@ -132,9 +132,27 @@ protected float CalculateMultiStageProgress(int stageIndex, int stageCount, int 
 | `System.Int32` | *remaining* | 当前阶段剩余工作量 |
 | `System.Int32` | *total* | 当前阶段总工作量 |
 
+### CalculateMultiStageProgress(int, int, float)
+计算多阶段操作的整体进度
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L388)
+```csharp title="Declaration"
+protected float CalculateMultiStageProgress(int stageIndex, int stageCount, float stageProgress)
+```
+
+##### Returns
+
+`System.Single`: 返回归一化的整体进度值（0-1）
+##### Parameters
+
+| Type | Name | Description |
+|:--- |:--- |:--- |
+| `System.Int32` | *stageIndex* | 当前阶段索引（从0开始） |
+| `System.Int32` | *stageCount* | 阶段总数 |
+| `System.Single` | *stageProgress* | 当前阶段进度（0-1） |
+
 ### AddChildOperation(AsyncOperationBase)
 添加子任务
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L371)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L401)
 ```csharp title="Declaration"
 protected void AddChildOperation(AsyncOperationBase child)
 ```
@@ -147,7 +165,7 @@ protected void AddChildOperation(AsyncOperationBase child)
 
 ### RemoveChildOperation(AsyncOperationBase)
 移除子任务
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L398)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L428)
 ```csharp title="Declaration"
 protected void RemoveChildOperation(AsyncOperationBase child)
 ```
@@ -160,13 +178,13 @@ protected void RemoveChildOperation(AsyncOperationBase child)
 
 ### ExecuteOnce()
 执行一次更新逻辑
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L417)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L447)
 ```csharp title="Declaration"
 protected void ExecuteOnce()
 ```
 ### ExecuteBatch(int)
 批量执行一定次数的更新逻辑
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L432)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L462)
 ```csharp title="Declaration"
 protected void ExecuteBatch(int count = 1000)
 ```
@@ -179,7 +197,7 @@ protected void ExecuteBatch(int count = 1000)
 
 ### ExecuteUntilComplete(int)
 循环执行更新逻辑直到操作完成
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L457)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L487)
 ```csharp title="Declaration"
 protected void ExecuteUntilComplete(int sleepMilliseconds = 1)
 ```
@@ -192,7 +210,7 @@ protected void ExecuteUntilComplete(int sleepMilliseconds = 1)
 
 ### CompareTo(AsyncOperationBase)
 
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L672)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L705)
 ```csharp title="Declaration"
 public int CompareTo(AsyncOperationBase other)
 ```
@@ -209,7 +227,7 @@ public int CompareTo(AsyncOperationBase other)
 
 ### GetAwaiter()
 获取用于 async/await 的等待器
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L683)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/AsyncOperation/AsyncOperationBase.cs#L716)
 ```csharp title="Declaration"
 public OperationAwaiter GetAwaiter()
 ```

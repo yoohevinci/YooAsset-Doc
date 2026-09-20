@@ -12,6 +12,12 @@ description: "资源包加密操作的输入参数"
 public readonly struct BundleEncryptArgs
 ```
 ## Properties
+### BundleName
+资源包名称
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Interfaces/IBundleEncryptor.cs#L12)
+```csharp title="Declaration"
+public string BundleName { get; }
+```
 ### FilePath
 待加密的源文件路径
 ###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Interfaces/IBundleEncryptor.cs#L17)

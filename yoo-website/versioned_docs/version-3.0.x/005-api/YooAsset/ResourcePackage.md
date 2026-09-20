@@ -64,7 +64,7 @@ public DestroyPackageOperation DestroyPackageAsync()
 
 [YooAsset.DestroyPackageOperation](../YooAsset/DestroyPackageOperation.md): 返回销毁包裹操作对象### RequestPackageVersionAsync()
 请求最新的资源版本
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L133)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L137)
 ```csharp title="Declaration"
 public RequestPackageVersionOperation RequestPackageVersionAsync()
 ```
@@ -73,7 +73,7 @@ public RequestPackageVersionOperation RequestPackageVersionAsync()
 
 [YooAsset.RequestPackageVersionOperation](../YooAsset/RequestPackageVersionOperation.md): 返回请求版本操作对象### RequestPackageVersionAsync(RequestPackageVersionOptions)
 请求最新的资源版本
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L145)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L149)
 ```csharp title="Declaration"
 public RequestPackageVersionOperation RequestPackageVersionAsync(RequestPackageVersionOptions options)
 ```
@@ -89,7 +89,7 @@ public RequestPackageVersionOperation RequestPackageVersionAsync(RequestPackageV
 
 ### LoadPackageManifestAsync(LoadPackageManifestOptions)
 加载指定版本的资源清单
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L158)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L162)
 ```csharp title="Declaration"
 public LoadPackageManifestOperation LoadPackageManifestAsync(LoadPackageManifestOptions options)
 ```
@@ -105,7 +105,7 @@ public LoadPackageManifestOperation LoadPackageManifestAsync(LoadPackageManifest
 
 ### PrefetchManifestAsync(PrefetchManifestOptions)
 预取指定版本的包裹资源清单
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L178)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L182)
 ```csharp title="Declaration"
 public PrefetchManifestOperation PrefetchManifestAsync(PrefetchManifestOptions options)
 ```
@@ -121,7 +121,7 @@ public PrefetchManifestOperation PrefetchManifestAsync(PrefetchManifestOptions o
 
 ### ClearCacheAsync(ClearCacheOptions)
 清理缓存文件
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L191)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L195)
 ```csharp title="Declaration"
 public ClearCacheOperation ClearCacheAsync(ClearCacheOptions options)
 ```
@@ -135,9 +135,22 @@ public ClearCacheOperation ClearCacheAsync(ClearCacheOptions options)
 |:--- |:--- |:--- |
 | [YooAsset.ClearCacheOptions](../YooAsset/ClearCacheOptions.md) | *options* | 清理缓存选项 |
 
+### StartOperation(CustomAsyncOperation)
+将自定义异步操作提交到包裹的调度器
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L210)
+```csharp title="Declaration"
+public void StartOperation(CustomAsyncOperation operation)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+|:--- |:--- |:--- |
+| [YooAsset.CustomAsyncOperation](../YooAsset/CustomAsyncOperation.md) | *operation* | 自定义异步操作 |
+
 ### GetPackageVersion()
 获取当前加载包裹的版本信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L205)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L224)
 ```csharp title="Declaration"
 public string GetPackageVersion()
 ```
@@ -146,7 +159,7 @@ public string GetPackageVersion()
 
 `System.String`: 返回当前包裹版本字符串### GetPackageNote()
 获取当前加载包裹的备注信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L215)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L234)
 ```csharp title="Declaration"
 public string GetPackageNote()
 ```
@@ -155,7 +168,7 @@ public string GetPackageNote()
 
 `System.String`: 返回当前包裹备注字符串### GetPackageDetails()
 获取当前加载包裹的详细信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L225)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L244)
 ```csharp title="Declaration"
 public PackageDetails GetPackageDetails()
 ```
@@ -164,7 +177,7 @@ public PackageDetails GetPackageDetails()
 
 [YooAsset.PackageDetails](../YooAsset/PackageDetails.md): 返回包含包裹配置的详细信息对象### UnloadAllAssetsAsync()
 强制回收所有资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L237)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L256)
 ```csharp title="Declaration"
 public UnloadAllAssetsOperation UnloadAllAssetsAsync()
 ```
@@ -173,7 +186,7 @@ public UnloadAllAssetsOperation UnloadAllAssetsAsync()
 
 [YooAsset.UnloadAllAssetsOperation](../YooAsset/UnloadAllAssetsOperation.md): 返回卸载资源操作对象### UnloadAllAssetsAsync(UnloadAllAssetsOptions)
 强制回收所有资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L248)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L269)
 ```csharp title="Declaration"
 public UnloadAllAssetsOperation UnloadAllAssetsAsync(UnloadAllAssetsOptions options)
 ```
@@ -189,7 +202,7 @@ public UnloadAllAssetsOperation UnloadAllAssetsAsync(UnloadAllAssetsOptions opti
 
 ### UnloadUnusedAssetsAsync()
 回收不再使用的资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L261)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L282)
 ```csharp title="Declaration"
 public UnloadUnusedAssetsOperation UnloadUnusedAssetsAsync()
 ```
@@ -198,7 +211,7 @@ public UnloadUnusedAssetsOperation UnloadUnusedAssetsAsync()
 
 [YooAsset.UnloadUnusedAssetsOperation](../YooAsset/UnloadUnusedAssetsOperation.md): 返回卸载未使用资源操作对象### UnloadUnusedAssetsAsync(UnloadUnusedAssetsOptions)
 回收不再使用的资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L274)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L295)
 ```csharp title="Declaration"
 public UnloadUnusedAssetsOperation UnloadUnusedAssetsAsync(UnloadUnusedAssetsOptions options)
 ```
@@ -214,7 +227,7 @@ public UnloadUnusedAssetsOperation UnloadUnusedAssetsAsync(UnloadUnusedAssetsOpt
 
 ### TryUnloadUnusedAsset(string, int)
 尝试卸载指定的未使用资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L287)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L308)
 ```csharp title="Declaration"
 public void TryUnloadUnusedAsset(string location, int loopCount = 10)
 ```
@@ -228,7 +241,7 @@ public void TryUnloadUnusedAsset(string location, int loopCount = 10)
 
 ### TryUnloadUnusedAsset(AssetInfo, int)
 尝试卸载指定的未使用资源
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L299)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L320)
 ```csharp title="Declaration"
 public void TryUnloadUnusedAsset(AssetInfo assetInfo, int loopCount = 10)
 ```
@@ -242,7 +255,7 @@ public void TryUnloadUnusedAsset(AssetInfo assetInfo, int loopCount = 10)
 
 ### GetDownloadSize(string)
 获取指定资源需要下载的文件总大小
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L312)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L333)
 ```csharp title="Declaration"
 public long GetDownloadSize(string location)
 ```
@@ -258,7 +271,7 @@ public long GetDownloadSize(string location)
 
 ### GetDownloadSize(AssetInfo)
 获取指定资源需要下载的文件总大小
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L324)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L345)
 ```csharp title="Declaration"
 public long GetDownloadSize(AssetInfo assetInfo)
 ```
@@ -274,7 +287,7 @@ public long GetDownloadSize(AssetInfo assetInfo)
 
 ### GetAllAssetInfos()
 获取所有的资源信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L334)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L355)
 ```csharp title="Declaration"
 public AssetInfo[] GetAllAssetInfos()
 ```
@@ -283,7 +296,7 @@ public AssetInfo[] GetAllAssetInfos()
 
 `YooAsset.AssetInfo[]`: 返回包含所有资源信息的数组### GetAssetInfos(string)
 获取资源信息列表
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L345)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L366)
 ```csharp title="Declaration"
 public AssetInfo[] GetAssetInfos(string tag)
 ```
@@ -299,7 +312,7 @@ public AssetInfo[] GetAssetInfos(string tag)
 
 ### GetAssetInfos(string[])
 获取资源信息列表
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L357)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L378)
 ```csharp title="Declaration"
 public AssetInfo[] GetAssetInfos(string[] tags)
 ```
@@ -315,7 +328,7 @@ public AssetInfo[] GetAssetInfos(string[] tags)
 
 ### GetAssetInfo(string)
 获取资源信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L368)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L389)
 ```csharp title="Declaration"
 public AssetInfo GetAssetInfo(string location)
 ```
@@ -331,7 +344,7 @@ public AssetInfo GetAssetInfo(string location)
 
 ### GetAssetInfo(string, Type)
 获取资源信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L380)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L401)
 ```csharp title="Declaration"
 public AssetInfo GetAssetInfo(string location, Type type)
 ```
@@ -348,7 +361,7 @@ public AssetInfo GetAssetInfo(string location, Type type)
 
 ### GetAssetInfoByGuid(string)
 获取资源信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L391)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L412)
 ```csharp title="Declaration"
 public AssetInfo GetAssetInfoByGuid(string assetGuid)
 ```
@@ -364,7 +377,7 @@ public AssetInfo GetAssetInfoByGuid(string assetGuid)
 
 ### GetAssetInfoByGuid(string, Type)
 获取资源信息
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L403)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L424)
 ```csharp title="Declaration"
 public AssetInfo GetAssetInfoByGuid(string assetGuid, Type type)
 ```
@@ -381,7 +394,7 @@ public AssetInfo GetAssetInfoByGuid(string assetGuid, Type type)
 
 ### IsLocationValid(string)
 资源定位地址是否有效
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L414)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L435)
 ```csharp title="Declaration"
 public bool IsLocationValid(string location)
 ```
@@ -397,7 +410,7 @@ public bool IsLocationValid(string location)
 
 ### LoadSceneSync(string, LoadSceneMode, LocalPhysicsMode)
 同步加载场景
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L430)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L451)
 ```csharp title="Declaration"
 public SceneHandle LoadSceneSync(string location, LoadSceneMode sceneMode = LoadSceneMode.Single, LocalPhysicsMode physicsMode = LocalPhysicsMode.None)
 ```
@@ -415,7 +428,7 @@ public SceneHandle LoadSceneSync(string location, LoadSceneMode sceneMode = Load
 
 ### LoadSceneSync(AssetInfo, LoadSceneMode, LocalPhysicsMode)
 同步加载场景
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L444)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L465)
 ```csharp title="Declaration"
 public SceneHandle LoadSceneSync(AssetInfo assetInfo, LoadSceneMode sceneMode = LoadSceneMode.Single, LocalPhysicsMode physicsMode = LocalPhysicsMode.None)
 ```
@@ -433,7 +446,7 @@ public SceneHandle LoadSceneSync(AssetInfo assetInfo, LoadSceneMode sceneMode = 
 
 ### LoadSceneAsync(string, LoadSceneMode, LocalPhysicsMode, bool, uint)
 加载场景
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L459)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L480)
 ```csharp title="Declaration"
 public SceneHandle LoadSceneAsync(string location, LoadSceneMode sceneMode = LoadSceneMode.Single, LocalPhysicsMode physicsMode = LocalPhysicsMode.None, bool allowSceneActivation = true, uint priority = 0)
 ```
@@ -453,7 +466,7 @@ public SceneHandle LoadSceneAsync(string location, LoadSceneMode sceneMode = Loa
 
 ### LoadSceneAsync(AssetInfo, LoadSceneMode, LocalPhysicsMode, bool, uint)
 加载场景
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L475)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L496)
 ```csharp title="Declaration"
 public SceneHandle LoadSceneAsync(AssetInfo assetInfo, LoadSceneMode sceneMode = LoadSceneMode.Single, LocalPhysicsMode physicsMode = LocalPhysicsMode.None, bool allowSceneActivation = true, uint priority = 0)
 ```
@@ -473,7 +486,7 @@ public SceneHandle LoadSceneAsync(AssetInfo assetInfo, LoadSceneMode sceneMode =
 
 ### LoadAssetSync(AssetInfo)
 同步加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L499)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L520)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetSync(AssetInfo assetInfo)
 ```
@@ -489,7 +502,7 @@ public AssetHandle LoadAssetSync(AssetInfo assetInfo)
 
 ### LoadAssetSync&lt;TObject&gt;(string)
 同步加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L511)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L532)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetSync<TObject>(string location) where TObject : Object
 ```
@@ -509,7 +522,7 @@ public AssetHandle LoadAssetSync<TObject>(string location) where TObject : Objec
 | `TObject` | 资源类型 |
 ### LoadAssetSync(string, Type)
 同步加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L524)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L545)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetSync(string location, Type type)
 ```
@@ -526,7 +539,7 @@ public AssetHandle LoadAssetSync(string location, Type type)
 
 ### LoadAssetSync(string)
 同步加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L536)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L557)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetSync(string location)
 ```
@@ -542,7 +555,7 @@ public AssetHandle LoadAssetSync(string location)
 
 ### LoadAssetAsync(AssetInfo, uint)
 加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L550)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L571)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetAsync(AssetInfo assetInfo, uint priority = 0)
 ```
@@ -559,7 +572,7 @@ public AssetHandle LoadAssetAsync(AssetInfo assetInfo, uint priority = 0)
 
 ### LoadAssetAsync&lt;TObject&gt;(string, uint)
 加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L563)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L584)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetAsync<TObject>(string location, uint priority = 0) where TObject : Object
 ```
@@ -580,7 +593,7 @@ public AssetHandle LoadAssetAsync<TObject>(string location, uint priority = 0) w
 | `TObject` | 资源类型 |
 ### LoadAssetAsync(string, Type, uint)
 加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L577)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L598)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetAsync(string location, Type type, uint priority = 0)
 ```
@@ -598,7 +611,7 @@ public AssetHandle LoadAssetAsync(string location, Type type, uint priority = 0)
 
 ### LoadAssetAsync(string, uint)
 加载资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L590)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L611)
 ```csharp title="Declaration"
 public AssetHandle LoadAssetAsync(string location, uint priority = 0)
 ```
@@ -615,7 +628,7 @@ public AssetHandle LoadAssetAsync(string location, uint priority = 0)
 
 ### LoadSubAssetsSync(AssetInfo)
 同步加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L615)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L636)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsSync(AssetInfo assetInfo)
 ```
@@ -631,7 +644,7 @@ public SubAssetsHandle LoadSubAssetsSync(AssetInfo assetInfo)
 
 ### LoadSubAssetsSync&lt;TObject&gt;(string)
 同步加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L627)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L648)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsSync<TObject>(string location) where TObject : Object
 ```
@@ -651,7 +664,7 @@ public SubAssetsHandle LoadSubAssetsSync<TObject>(string location) where TObject
 | `TObject` | 资源类型 |
 ### LoadSubAssetsSync(string, Type)
 同步加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L640)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L661)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsSync(string location, Type type)
 ```
@@ -668,7 +681,7 @@ public SubAssetsHandle LoadSubAssetsSync(string location, Type type)
 
 ### LoadSubAssetsSync(string)
 同步加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L652)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L673)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsSync(string location)
 ```
@@ -684,7 +697,7 @@ public SubAssetsHandle LoadSubAssetsSync(string location)
 
 ### LoadSubAssetsAsync(AssetInfo, uint)
 加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L666)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L687)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsAsync(AssetInfo assetInfo, uint priority = 0)
 ```
@@ -701,7 +714,7 @@ public SubAssetsHandle LoadSubAssetsAsync(AssetInfo assetInfo, uint priority = 0
 
 ### LoadSubAssetsAsync&lt;TObject&gt;(string, uint)
 加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L679)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L700)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsAsync<TObject>(string location, uint priority = 0) where TObject : Object
 ```
@@ -722,7 +735,7 @@ public SubAssetsHandle LoadSubAssetsAsync<TObject>(string location, uint priorit
 | `TObject` | 资源类型 |
 ### LoadSubAssetsAsync(string, Type, uint)
 加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L693)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L714)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsAsync(string location, Type type, uint priority = 0)
 ```
@@ -740,7 +753,7 @@ public SubAssetsHandle LoadSubAssetsAsync(string location, Type type, uint prior
 
 ### LoadSubAssetsAsync(string, uint)
 加载子资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L706)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L727)
 ```csharp title="Declaration"
 public SubAssetsHandle LoadSubAssetsAsync(string location, uint priority = 0)
 ```
@@ -757,7 +770,7 @@ public SubAssetsHandle LoadSubAssetsAsync(string location, uint priority = 0)
 
 ### LoadAllAssetsSync(AssetInfo)
 同步加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L731)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L752)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsSync(AssetInfo assetInfo)
 ```
@@ -773,7 +786,7 @@ public AllAssetsHandle LoadAllAssetsSync(AssetInfo assetInfo)
 
 ### LoadAllAssetsSync&lt;TObject&gt;(string)
 同步加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L743)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L764)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsSync<TObject>(string location) where TObject : Object
 ```
@@ -793,7 +806,7 @@ public AllAssetsHandle LoadAllAssetsSync<TObject>(string location) where TObject
 | `TObject` | 资源类型 |
 ### LoadAllAssetsSync(string, Type)
 同步加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L756)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L777)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsSync(string location, Type type)
 ```
@@ -810,7 +823,7 @@ public AllAssetsHandle LoadAllAssetsSync(string location, Type type)
 
 ### LoadAllAssetsSync(string)
 同步加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L768)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L789)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsSync(string location)
 ```
@@ -826,7 +839,7 @@ public AllAssetsHandle LoadAllAssetsSync(string location)
 
 ### LoadAllAssetsAsync(AssetInfo, uint)
 加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L782)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L803)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsAsync(AssetInfo assetInfo, uint priority = 0)
 ```
@@ -843,7 +856,7 @@ public AllAssetsHandle LoadAllAssetsAsync(AssetInfo assetInfo, uint priority = 0
 
 ### LoadAllAssetsAsync&lt;TObject&gt;(string, uint)
 加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L795)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L816)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsAsync<TObject>(string location, uint priority = 0) where TObject : Object
 ```
@@ -864,7 +877,7 @@ public AllAssetsHandle LoadAllAssetsAsync<TObject>(string location, uint priorit
 | `TObject` | 资源类型 |
 ### LoadAllAssetsAsync(string, Type, uint)
 加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L809)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L830)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsAsync(string location, Type type, uint priority = 0)
 ```
@@ -882,7 +895,7 @@ public AllAssetsHandle LoadAllAssetsAsync(string location, Type type, uint prior
 
 ### LoadAllAssetsAsync(string, uint)
 加载资源包内所有资源对象
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L822)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L843)
 ```csharp title="Declaration"
 public AllAssetsHandle LoadAllAssetsAsync(string location, uint priority = 0)
 ```
@@ -899,7 +912,7 @@ public AllAssetsHandle LoadAllAssetsAsync(string location, uint priority = 0)
 
 ### EnsureBundleFileAsync(EnsureBundleFileOptions)
 确保资源包文件已就绪
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L847)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L868)
 ```csharp title="Declaration"
 public EnsureBundleFileOperation EnsureBundleFileAsync(EnsureBundleFileOptions options)
 ```
@@ -915,7 +928,7 @@ public EnsureBundleFileOperation EnsureBundleFileAsync(EnsureBundleFileOptions o
 
 ### LoadBundleFileSync(AssetInfo)
 同步加载资源包文件
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L866)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L887)
 ```csharp title="Declaration"
 public BundleFileHandle LoadBundleFileSync(AssetInfo assetInfo)
 ```
@@ -931,7 +944,7 @@ public BundleFileHandle LoadBundleFileSync(AssetInfo assetInfo)
 
 ### LoadBundleFileSync(string)
 同步加载资源包文件
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L877)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L898)
 ```csharp title="Declaration"
 public BundleFileHandle LoadBundleFileSync(string location)
 ```
@@ -947,7 +960,7 @@ public BundleFileHandle LoadBundleFileSync(string location)
 
 ### LoadBundleFileAsync(AssetInfo, uint)
 异步加载资源包文件
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L890)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L911)
 ```csharp title="Declaration"
 public BundleFileHandle LoadBundleFileAsync(AssetInfo assetInfo, uint priority = 0)
 ```
@@ -964,7 +977,7 @@ public BundleFileHandle LoadBundleFileAsync(AssetInfo assetInfo, uint priority =
 
 ### LoadBundleFileAsync(string, uint)
 异步加载资源包文件
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L902)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L923)
 ```csharp title="Declaration"
 public BundleFileHandle LoadBundleFileAsync(string location, uint priority = 0)
 ```
@@ -981,7 +994,7 @@ public BundleFileHandle LoadBundleFileAsync(string location, uint priority = 0)
 
 ### CreateResourceDownloader(ResourceDownloaderOptions)
 创建资源下载器，用于下载指定的资源标签关联的资源包文件。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L925)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L946)
 ```csharp title="Declaration"
 public ResourceDownloaderOperation CreateResourceDownloader(ResourceDownloaderOptions options)
 ```
@@ -997,7 +1010,7 @@ public ResourceDownloaderOperation CreateResourceDownloader(ResourceDownloaderOp
 
 ### CreateResourceDownloader(BundleDownloaderOptions)
 创建资源下载器，用于下载指定的资源信息列表依赖的资源包文件。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L936)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L957)
 ```csharp title="Declaration"
 public ResourceDownloaderOperation CreateResourceDownloader(BundleDownloaderOptions options)
 ```
@@ -1013,7 +1026,7 @@ public ResourceDownloaderOperation CreateResourceDownloader(BundleDownloaderOpti
 
 ### CreateResourceUnpacker(ResourceUnpackerOptions)
 创建内置资源解压器，用于解压指定的资源标签关联的资源包文件。
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L949)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L970)
 ```csharp title="Declaration"
 public ResourceUnpackerOperation CreateResourceUnpacker(ResourceUnpackerOptions options)
 ```
@@ -1029,7 +1042,7 @@ public ResourceUnpackerOperation CreateResourceUnpacker(ResourceUnpackerOptions 
 
 ### CreateResourceImporter(BundleImporterOptions)
 创建资源导入器
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L962)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/ResourcePackage.cs#L983)
 ```csharp title="Declaration"
 public ResourceImporterOperation CreateResourceImporter(BundleImporterOptions options)
 ```

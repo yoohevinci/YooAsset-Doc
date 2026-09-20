@@ -175,20 +175,26 @@ URL 选择策略 [YooAsset.IDownloadUrlPolicy](../YooAsset/IDownloadUrlPolicy.md
 DownloadUrlPolicy = 26
 ```
 ### WebPlatformStrategy
-WebGL 平台策略 `YooAsset.IWebPlatformStrategy`
+Web 平台通用策略 `YooAsset.IWebPlatformStrategy`
 ###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/FileSystem/EFileSystemParameter.cs#L147)
 ```csharp title="Declaration"
 WebPlatformStrategy = 27
 ```
-### BundleUnpackPolicy
-内置资源包解包策略 [YooAsset.IBundleUnpackPolicy](../YooAsset/IBundleUnpackPolicy.md)
+### WebPreloadStrategy
+Web 平台预下载策略 `YooAsset.IWebPreloadStrategy`
 ###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/FileSystem/EFileSystemParameter.cs#L152)
 ```csharp title="Declaration"
-BundleUnpackPolicy = 28
+WebPreloadStrategy = 28
+```
+### BundleUnpackPolicy
+内置资源包解包策略 [YooAsset.IBundleUnpackPolicy](../YooAsset/IBundleUnpackPolicy.md)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/FileSystem/EFileSystemParameter.cs#L157)
+```csharp title="Declaration"
+BundleUnpackPolicy = 29
 ```
 ### BuiltinFileAccessor
 内置文件访问器 [YooAsset.IBuiltinFileAccessor](../YooAsset/IBuiltinFileAccessor.md)
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/FileSystem/EFileSystemParameter.cs#L157)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/FileSystem/EFileSystemParameter.cs#L162)
 ```csharp title="Declaration"
-BuiltinFileAccessor = 29
+BuiltinFileAccessor = 30
 ```

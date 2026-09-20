@@ -48,3 +48,9 @@ public string Address { get; }
 ```csharp title="Declaration"
 public string AssetPath { get; }
 ```
+### Tags
+资源标签集合
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/AssetInfo.cs#L131)
+```csharp title="Declaration"
+public PackageTags Tags { get; }
+```

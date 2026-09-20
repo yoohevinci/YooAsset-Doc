@@ -26,7 +26,7 @@ protected override void InternalUpdate()
 ```
 ### InternalGetDescription()
 获取操作的描述信息（子类可选实现）
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/LoadPackageManifestOperation.cs#L101)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/ResourcePackage/Operations/LoadPackageManifestOperation.cs#L102)
 ```csharp title="Declaration"
 protected override string InternalGetDescription()
 ```

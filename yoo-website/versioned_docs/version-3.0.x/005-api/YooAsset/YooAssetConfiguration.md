@@ -21,7 +21,7 @@ public static string GetYooFolderName()
 
 ##### Returns
 
-`System.String`: 文件夹名称。如果未配置则返回默认值 "yoo"。### GetBuildReportFileName(string, string)
+`System.String`: 文件夹名称。如果未配置则返回默认值 "yoo"### GetBuildReportFileName(string, string)
 获取构建报告的文件名
 ###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L66)
 ```csharp title="Declaration"
@@ -55,26 +55,9 @@ public static string GetManifestBinaryFileName(string packageName, string packag
 | `System.String` | *packageName* | 包裹名称 |
 | `System.String` | *packageVersion* | 包裹版本号 |
 
-### GetManifestJsonFileName(string, string)
-获取清单 JSON 文件的文件名
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L106)
-```csharp title="Declaration"
-public static string GetManifestJsonFileName(string packageName, string packageVersion)
-```
-
-##### Returns
-
-`System.String`: 包含 .json 扩展名的文件名
-##### Parameters
-
-| Type | Name | Description |
-|:--- |:--- |:--- |
-| `System.String` | *packageName* | 包裹名称 |
-| `System.String` | *packageVersion* | 包裹版本号 |
-
 ### GetPackageHashFileName(string, string)
 获取包裹的哈希校验文件名
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L126)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L106)
 ```csharp title="Declaration"
 public static string GetPackageHashFileName(string packageName, string packageVersion)
 ```
@@ -91,7 +74,7 @@ public static string GetPackageHashFileName(string packageName, string packageVe
 
 ### GetPackageVersionFileName(string)
 获取包裹的版本记录文件名
-###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L145)
+###### [View Source](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Runtime/Settings/YooAssetConfiguration.cs#L125)
 ```csharp title="Declaration"
 public static string GetPackageVersionFileName(string packageName)
 ```
