@@ -4,7 +4,7 @@ Unity 引擎的地形（Terrain）渲染流程比较特殊，普通的着色器�
 
 在 YooAsset 的扩展范例里，`ShaderVariantCollector` 工具会先收集资源包裹内的所有材质资源，然后在临时场景中创建球体并挂载这些材质，通过相机渲染来触发 Unity 编辑器记录当前使用到的着色器变种。
 
-完整代码请参考：[Extension Sample/Editor/ShaderVariantCollector](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Editor/ShaderVariantCollector)目录脚本！
+完整代码请参考：[Extension/Editor/ShaderVariantCollector](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Editor/ShaderVariantCollector)目录脚本！
 
 ## 地形的特殊性
 

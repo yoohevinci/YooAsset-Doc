@@ -14,6 +14,6 @@
 
 如果不是直接分发构建产物，而是把下载的DLC资源手动合并进内置目录，那么必须重新生成Catalog文件，使其包含新增的DLC资源，否则内置文件系统无法识别这些文件。
 
-可以使用扩展示例工程（Extension Sample）提供的工具：菜单 `Tools` → `Builtin Catalog Generator`，选择内置资源目录后点击生成即可。该工具会扫描目录下所有Package（以`.version`文件定位），为每个Package重新生成Catalog文件。
+可以使用扩展示例工程（Extension）提供的工具：菜单 `Tools` → `Builtin Catalog Generator`，选择内置资源目录后点击生成即可。该工具会扫描目录下所有Package（以`.version`文件定位），为每个Package重新生成Catalog文件。
 
 > 注意：旧版本通过 `DISABLE_CATALOG_FILE` 参数禁用Catalog的方案已在 v3 移除。Catalog 现在是内置文件系统的必备文件，请通过上述工具生成，不要省略。

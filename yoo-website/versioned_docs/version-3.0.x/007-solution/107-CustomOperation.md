@@ -103,4 +103,4 @@ Debug.Log(operation.Text);
 
 扩展工程里提供了多个现成的自定义操作范例，包括按资源标签批量加载资源和获取缓存大小：
 
-[Extension Sample/Runtime/ExtensionOperation](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Runtime/ExtensionOperation)
+[Extension/Runtime/ExtensionOperation](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Runtime/ExtensionOperation)

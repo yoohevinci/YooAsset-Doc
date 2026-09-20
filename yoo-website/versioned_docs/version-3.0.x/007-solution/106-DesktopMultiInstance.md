@@ -82,7 +82,7 @@ public static class MultiInstanceStartup
 要点：
 
 1. `instanceId` 为必填参数，不能为空；请为每个进程分配稳定且唯一的实例标识。
-2. `CacheRootHelper.cs` 属于扩展工程的文件：Extension Sample/Runtime/CacheRootHelper
+2. `CacheRootHelper.cs` 属于扩展工程的文件：Extension/Runtime/CacheRootHelper
 3. `CacheRootHelper.GetDefaultCacheRoot()` 返回平台默认缓存根目录，也可以改用自定义的基础目录。
 4. 需要把可写数据完整隔离时，必须让以下三处都指向该进程的隔离目录：
    - `SandboxFileSystem` 的 `packageRoot`（下载缓存）。

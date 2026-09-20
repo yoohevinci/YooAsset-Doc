@@ -6,15 +6,15 @@
 
 #### 示例内容
 
-**Space Shooter** 太空战机DEMO，包含完整资源热更流程演示。
+**Space Shooter** 太空战机DEMO，包含资源更新、资源下载和资源加载的完整流程演示。
 
-**Mini Game** 小游戏平台的文件系统扩展库。
+**Mini Game** 小游戏平台的文件系统扩展库，包含微信、抖音、支付宝、Taptap、OPPO、vivo、快手和Google Play平台的文件系统实现。
 
-**Extension Sample** 包含编辑器扩展代码的示例和着色器变种收集器。
+**Extension** 扩展示例，包含资源引用、Bundle加密、自定义异步操作、图集加载器和UI面板监控等运行时示例，以及着色器变种收集器、包裹比对、包裹导入等编辑器工具。
 
-**UniTask Sample** 包含支持UniTask代码的示例。
+**UniTask** UniTask集成示例，包含UniTask的配置教程。
 
-**Test Sample** 单元测试用例。
+**Tests** 单元测试用例，覆盖资源加载、加密解密和文件系统等流程。
 
 #### 导入流程注意事项
 

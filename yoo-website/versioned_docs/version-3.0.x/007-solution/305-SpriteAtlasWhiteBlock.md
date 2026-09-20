@@ -21,7 +21,7 @@ YooAsset加载资源时，会根据资源清单中记录的实际依赖加载Bun
 
 该方案在保存UI预制体时扫描所有 `Image` 组件，根据Sprite找到对应的SpriteAtlas，并将其写入 `PanelManifest.ReferencesAtlas`。序列化后的 `SpriteAtlas` 字段会形成显式资源引用，因此YooAsset能够识别并记录 `UI预制体 -> SpriteAtlas` 的依赖关系。
 
-完整代码请参考：[Extension Sample/Runtime/UIPanelMonitor](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Runtime/UIPanelMonitor)目录脚本。
+完整代码请参考：[Extension/Runtime/UIPanelMonitor](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Runtime/UIPanelMonitor)目录脚本。
 
 导入相关脚本后，需要开启监控并配置项目目录的GUID。目录GUID可以从对应目录的 `.meta` 文件中获取。
 

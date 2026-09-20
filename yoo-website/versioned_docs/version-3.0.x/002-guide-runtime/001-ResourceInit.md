@@ -301,7 +301,7 @@ private IEnumerator InitPackage()
 
 ### 资源文件解密方法
 
-实现一个继承IBundleDecryptor相关接口的类，参考代码：[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Test%20Sample/Runtime/CryptoHelpers/TestAssetBundleDecryptor.cs)
+实现一个继承IBundleDecryptor相关接口的类，参考代码：[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Tests/Runtime/CryptoHelpers/TestAssetBundleDecryptor.cs)
 
 ```csharp
 private IEnumerator InitPackage()
@@ -319,7 +319,7 @@ private IEnumerator InitPackage()
 
 ### 资源清单解密方法
 
-实现一个继承IManifestDecryptor接口的类，参考代码：[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Test%20Sample/Runtime/CryptoHelpers/TestManifestDecryptor.cs)
+实现一个继承IManifestDecryptor接口的类，参考代码：[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Tests/Runtime/CryptoHelpers/TestManifestDecryptor.cs)
 
 ```csharp
 private IEnumerator InitPackage()

@@ -12,7 +12,7 @@
 4. 本地可用版本优先使用上次完整更新成功的版本，其次使用包体内置版本。
 5. 只有资源下载完整成功之后，才记录本地版本。
 
-关于获取包体内资源版本的[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Runtime/ExtensionOperation/GetBuildinPackageVersionOperation.cs)
+关于获取包体内资源版本的[示例代码](https://github.com/tuyoogame/YooAsset/blob/yoo3/Assets/YooAsset/Samples~/Extension/Runtime/ExtensionOperation/GetBuildinPackageVersionOperation.cs)
 
 注意：下面示例里的`OperationHelper.StartOperation()`来自扩展示例工程，用于启动业务自定义操作。
 

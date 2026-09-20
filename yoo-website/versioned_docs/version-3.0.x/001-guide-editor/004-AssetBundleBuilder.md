@@ -110,7 +110,7 @@
 - IBundleMemoryDecryptor 通过文件内存来解密加载。
 - IBundleStreamDecryptor 通过文件流来解密加载。
 
-参考：[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Test%20Sample/Runtime/CryptoHelpers)
+参考：[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Tests/Runtime/CryptoHelpers)
 
 ### 资源清单加密
 
@@ -118,7 +118,7 @@
 
 构建页面选择清单加密服务类和清单解密服务类。
 
-参考：[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Test%20Sample/Runtime/CryptoHelpers)
+参考：[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Tests/Runtime/CryptoHelpers)
 
 ### 补丁包
 
@@ -156,7 +156,7 @@
 
 ### 版本比对
 
-当构建完成后需要将差异化内容上传到CDN服务器，可以参考[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Editor/PackageComparator)编写差异化比对工具。
+当构建完成后需要将差异化内容上传到CDN服务器，可以参考[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Editor/PackageComparator)编写差异化比对工具。
 
 ### 构建错误码
 
@@ -258,11 +258,11 @@ private static string GetBuiltinShaderBundleName(string packageName)
 
 1. 构建APP的时候自动处理
 
-   需要导入脚本到项目内：Samples/Extension Sample/Editor/PreprocessBuild（[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Editor/PreprocessBuild)）
+   需要导入脚本到项目内：Samples/Extension/Editor/PreprocessBuild（[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Editor/PreprocessBuild)）
 
 2. 手动人工生成
 
-   需要导入脚本到项目内：Samples/Extension Sample/Editor/CreateBuiltinCatalog（[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension%20Sample/Editor/CreateBuiltinCatalog)）
+   需要导入脚本到项目内：Samples/Extension/Editor/CreateBuiltinCatalog（[示例代码](https://github.com/tuyoogame/YooAsset/tree/yoo3/Assets/YooAsset/Samples~/Extension/Editor/CreateBuiltinCatalog)）
 
 ### 重要概念
 

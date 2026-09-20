@@ -8,10 +8,10 @@
 
 **资源弱引用**不直接持有资源对象，只保存资源的定位信息（包裹名 + 资源 GUID），运行时再按需异步加载、用完主动释放，让资源的加载与释放时机完全可控。
 
-> 本功能来自扩展示例工程（Extension Sample），使用前请先导入该示例。相关代码位于：
+> 本功能来自扩展示例工程（Extension），使用前请先导入该示例。相关代码位于：
 >
-> - 运行时：`Samples~/Extension Sample/Runtime/AssetReference/`
-> - 编辑器：`Samples~/Extension Sample/Editor/AssetReference/`
+> - 运行时：`Samples~/Extension/Runtime/AssetReference/`
+> - 编辑器：`Samples~/Extension/Editor/AssetReference/`
 
 ### 使用步骤
 
